@@ -1,0 +1,15 @@
+# Pre-installed on Kaggle Python images (versions recorded at run time in logs/implementation_audit.json)
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+matplotlib
+tabulate
+requests
+torch
+transformers
+sentence-transformers
+datasets
+accelerate  # downstream generator only
+pytest
